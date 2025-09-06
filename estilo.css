@@ -1,0 +1,79 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Verdana, sans-serif;
+}
+
+/* Estilo do corpo da página */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container do formulário ou resultado */
+.form-container {
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    color: #52b0fd;
+}
+
+/* Parágrafos do resultado */
+.form-container p {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+/* Destaque de status */
+.form-container p strong {
+    color: #333;
+}
+
+/* Botão de voltar */
+input[type="button"] {
+    padding: 12px 20px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+input[type="button"]:hover {
+    background-color: #5a6268;
+}
+
+/* Estilo condicional para status */
+.status-aprovado {
+    color: green;
+    font-weight: bold;
+}
+
+.status-final {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-reprovado {
+    color: red;
+    font-weight: bold;
+}
+
